@@ -1,1 +1,25 @@
 /* Add CSS Styling */
+
+p {
+    font-family: Arial, sans-serif;
+    background-color: rgb(255,167,167) ;
+}
+
+/* Number 3 */
+.two {
+    font-size: 25px;
+}
+
+/* ID */
+#id-four{
+    color:blue;
+    font-size: 35px;
+    
+}
+
+#id-five{
+    font-size: 25px;
+    font-weight: bold;
+    background-color: rgb(128,255,128);
+}
+
